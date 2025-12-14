@@ -1,0 +1,8 @@
+[project]
+name = "ske-radium"
+version = "0.1.0"
+dependencies = [
+    "pyglet",
+    "PyOpenGL",
+    "opencv-python"
+]
